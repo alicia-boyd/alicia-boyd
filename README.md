@@ -23,7 +23,7 @@ My professional interests include business systems analysis, data analytics, fin
 
 ## Portfolio Projects
 
-### Natural Gas Cost Optimization
+### [Natural Gas Cost Optimization](https://github.com/alicia-boyd/natural-gas-cost-optimization)
 **Status: Completed**
 
 An MBA business analytics project applying linear programming and Excel Solver to minimize natural gas supply costs while satisfying operational and environmental constraints.
