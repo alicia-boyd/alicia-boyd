@@ -26,8 +26,9 @@ My professional interests include business systems analysis, data analytics, fin
 ### [Natural Gas Cost Optimization](https://github.com/alicia-boyd/natural-gas-cost-optimization)
 **Status: Completed**
 
-An MBA business analytics project applying linear programming and Excel Solver to minimize natural gas supply costs while satisfying operational and environmental constraints.
+Developed a linear programming optimization model using Excel Solver to evaluate natural gas supply costs and environmental constraints. Achieved a modeled 40% reduction in methane emissions while maintaining 100% customer demand satisfaction, with an 8.67% increase in daily operating costs.
 
+**Tools:** Microsoft Excel, Solver, Linear Programming, Scenario Analysis
 ### Banking System Case Study
 **Status: In Progress**
 
