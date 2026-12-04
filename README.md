@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Alicia Boyd 👋
 
-<!--
-**alicia-boyd/alicia-boyd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Systems Analyst | MBA Student – Business Analytics | Financial Technology
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Business Systems Analyst with five years of professional experience in financial technology, supporting enterprise banking systems, business requirements, functional design, user acceptance testing (UAT), and production support.
+
+I hold a bachelor's degree in Management Information Systems and am currently pursuing an MBA with a concentration in Business Analytics at the University of Arkansas at Little Rock.
+
+My professional interests include business systems analysis, data analytics, financial technology, process optimization, project management, and AI governance.
+
+## Technical & Professional Skills
+
+| Category | Skills |
+| --- | --- |
+| Business Analysis | Requirements Gathering, BRD, FRD, Process Mapping |
+| Data & Analytics | SQL, Power BI, Microsoft Excel |
+| Software Testing | UAT, Test Case Development, Defect Tracking |
+| Enterprise Systems | Production Support, Systems Analysis |
+| Tools & Platforms | Jira, ServiceNow, SharePoint |
+| Business Strategy | Process Improvement, Business Optimization |
+
+## Portfolio Projects
+
+### Natural Gas Cost Optimization
+**Status: Completed**
+
+An MBA business analytics project applying linear programming and Excel Solver to minimize natural gas supply costs while satisfying operational and environmental constraints.
+
+### Banking System Case Study
+**Status: In Progress**
+
+A business systems analysis project focused on requirements documentation, functional design, business rules, and system workflows.
+
+### Software Testing & UAT
+**Status: Planned**
+
+A software testing project demonstrating test case development, requirements traceability, defect management, and user acceptance testing.
+
+### Banking SQL Data Analysis
+**Status: Planned**
+
+A data analytics project focused on querying banking datasets, identifying trends, and generating actionable business insights.
+
+## Education
+
+- **MBA – Business Analytics** | University of Arkansas at Little Rock | In Progress
+- **Bachelor's Degree – Management Information Systems** | 2021
+
+## Professional Development
+
+- Microsoft Power BI Data Analyst (PL-300) – In Progress
+- SQL & Data Analytics
+- AI Governance & Risk Management
+- Project Management
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/alicia-boyd)
+
+---
+
+*Bridging business, technology, and data to deliver meaningful business solutions.*
