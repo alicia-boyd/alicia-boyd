@@ -29,10 +29,22 @@ My professional interests include business systems analysis, data analytics, fin
 Developed a linear programming optimization model using Excel Solver to evaluate natural gas supply costs and environmental constraints. Achieved a modeled 40% reduction in methane emissions while maintaining 100% customer demand satisfaction, with an 8.67% increase in daily operating costs.
 
 **Tools:** Microsoft Excel, Solver, Linear Programming, Scenario Analysis
-### Banking System Case Study
-**Status: In Progress**
+### [Horizon Financial Bank — UAT & AI-Assisted Automation](https://github.com/alicia-boyd/Horizon-Financial-Bank-UAT-Project)
 
-A business systems analysis project focused on requirements documentation, functional design, business rules, and system workflows.
+**Status:** Completed
+
+Developed an end-to-end fictional banking technology case study demonstrating business requirements, functional design, UAT execution, requirements traceability, defect management, regression testing, release governance, and AI-assisted automation.
+
+**Simulated Results:**
+- 10 business requirements and 10 functional requirements
+- 25 executed UAT test cases
+- 100% requirements mapping
+- Improved effective pass rate from 80% to 100%
+- 5 defects successfully remediated and retested
+
+**Tools:** Microsoft Excel, Microsoft Word, Claude AI, ChatGPT, HTML, CSS, JavaScript, GitHub Pages
+
+[View Project Case Study](https://alicia-boyd.github.io/Horizon-Financial-Bank-UAT-Project/) | [Launch Interactive UAT Assistant](https://alicia-boyd.github.io/Horizon-Financial-Bank-UAT-Project/horizon-uat-assistant-v2.2.html)
 
 ### Software Testing & UAT
 **Status: Planned**
